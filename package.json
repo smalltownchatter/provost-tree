@@ -1,0 +1,14 @@
+{
+  "name": "provost-tree-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Provost Tree Service website. Static HTML, CSS and JavaScript built with a tiny dependency-free Node script.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "SHOW_PENDING=1 node build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "dev": "SHOW_PENDING=1 node build.mjs && node scripts/serve.mjs"
+  }
+}
